@@ -1,12 +1,3 @@
-## Add README to GitHub:
-
-1. Go to your GitHub repo in the browser
-2. Click **"Add a README"** button or **"Add file" → "Create new file"**
-3. Name it `README.md`
-4. Paste this content:
-
----
-
 ```markdown
 # Smart Task Manager
 
@@ -60,8 +51,3 @@ npm start
 | GET | /api/tasks/filter | Filter tasks |
 | PUT | /api/tasks/:id | Update task |
 | DELETE | /api/tasks/:id | Delete task |
-
-
-5. Scroll down, click **"Commit changes"**
-
-Done! Your project now looks very professio
